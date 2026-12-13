@@ -51,7 +51,7 @@ function getStats() {
 function createBot() {
   log.info(`Connecting to ${cfg.server.host}:${cfg.server.port} as ${cfg.bot.username}...`);
 
- const options = {
+  const options = {
     host: cfg.server.host,
     port: cfg.server.port,
     username: cfg.bot.username,
@@ -60,7 +60,7 @@ function createBot() {
   if (cfg.server.version) {
     options.version = cfg.server.version;
   }
-  
+
   if (cfg.bot.auth !== 'microsoft' && cfg.bot.password) {
     options.password = cfg.bot.password;
   }
@@ -109,9 +109,17 @@ function createBot() {
     if (cfg.auth.autoRegister && msg.includes('/register')) {
       bot.chat(`/register ${cfg.auth.registerLoginPassword} ${cfg.auth.registerLoginPassword}`);
       log.info('Sent /register');
+      setTimeout(() => {
+        bot.chat('/s1');
+        log.info('Sent /s1');
+      }, 3000);
     } else if (cfg.auth.autoLogin && msg.includes('/login')) {
       bot.chat(`/login ${cfg.auth.registerLoginPassword}`);
       log.info('Sent /login');
+      setTimeout(() => {
+        bot.chat('/s1');
+        log.info('Sent /s1');
+      }, 3000);
     }
 
     if (
