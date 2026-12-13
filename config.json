@@ -1,19 +1,19 @@
 {
   "server": {
-    "host": "ip_of_your_smp_server", 
-    "port": 42422,
-    "version": "1.21.4"
+    "host": "go.minepeak.org", 
+    "port": 25565 ,
+    "version": "1.21.10"
   },
   "bot": {
-    "username": "aurora_assistant",
+    "username": "LOAFBREAD",
     "auth": "offline",
     "password": ""
   },
   "auth": {
-    "autoRegister": true,
+    "autoRegister": false,
     "autoLogin": true,
-    "registerLoginPassword": "Bot@12345",
-    "autoAcceptTeleport": true
+    "registerLoginPassword": "123123",
+    "autoAcceptTeleport": false
   },
   "antiAfk": {
     "enabled": true,
@@ -30,8 +30,8 @@
   },
   "chat": {
     "commandPrefix": "!",
-    "respondToGreetings": true,
-    "announceOnSpawn": true,
+    "respondToGreetings": false,
+    "announceOnSpawn": false,
     "ownerName": ""
   },
   "reconnect": {
